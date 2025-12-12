@@ -79,6 +79,7 @@ export default class Utils {
       Math.floor(d.asDays()) && `${Math.floor(d.asDays())}d`,
       d.hours() && `${d.hours()}h`,
       d.minutes() && `${d.minutes()}m`,
+      d.seconds() && `${d.seconds()}s`,
     ].filter(Boolean);
 
     return `${b.isBefore(a) ? '-' : ''}${parts.join(' ')}`;
